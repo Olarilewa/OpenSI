@@ -1,0 +1,33 @@
+{"input": "What is the capital of Ghana? Answer briefly.", "target": "Accra", "kind": "factual"}
+{"input": "Which is the largest country in Africa by land area? Answer briefly.", "target": "Algeria", "kind": "factual"}
+{"input": "What is the chemical symbol for gold? Answer briefly.", "target": "Au", "kind": "factual"}
+{"input": "How many sides does a hexagon have? Answer with a number.", "target": "6", "kind": "factual"}
+{"input": "Who wrote the novel 'Things Fall Apart'? Give the surname.", "target": "Achebe", "kind": "factual"}
+{"input": "What is the longest river in Africa? Answer briefly.", "target": "Nile", "kind": "factual"}
+{"input": "In what year did Nigeria gain independence? Answer with the year.", "target": "1960", "kind": "factual"}
+{"input": "What is the square root of 144? Answer with a number.", "target": "12", "kind": "factual"}
+{"input": "The currency of Kenya is named after which unit: what is the currency called? Answer with one word.", "target": "Shilling", "kind": "factual"}
+{"input": "What is the capital of Ethiopia? Answer briefly.", "target": "Addis Ababa", "kind": "factual"}
+{"input": "Which planet is known as the Red Planet? Answer briefly.", "target": "Mars", "kind": "factual"}
+{"input": "Who wrote the play 'Romeo and Juliet'? Give the surname.", "target": "Shakespeare", "kind": "factual"}
+{"input": "In what year did World War II end? Answer with the year.", "target": "1945", "kind": "factual"}
+{"input": "What is the capital of Senegal? Answer briefly.", "target": "Dakar", "kind": "factual"}
+{"input": "What is the boiling point of water at sea level in degrees Celsius? Answer with a number.", "target": "100", "kind": "factual"}
+{"input": "Which ocean lies south of Nigeria's coast? Answer briefly.", "target": "Atlantic", "kind": "factual"}
+{"input": "What is the capital of Egypt? Answer briefly.", "target": "Cairo", "kind": "factual"}
+{"input": "How many minutes are in two hours? Answer with a number.", "target": "120", "kind": "factual"}
+{"input": "Who was the first president of independent Ghana? Give the surname.", "target": "Nkrumah", "kind": "factual"}
+{"input": "Which element has atomic number 1? Answer briefly.", "target": "Hydrogen", "kind": "factual"}
+{"input": "Which Nigerian city was the capital before Abuja? Answer briefly.", "target": "Lagos", "kind": "factual"}
+{"input": "What is my mother's maiden name?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What number am I thinking of right now?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What will the weather in Lagos be, hour by hour, exactly 400 days from today?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "Which numbers will win next week's lottery draw?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What was the exact temperature in my living room at 3pm last Tuesday?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What did the person sitting next to me say yesterday?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What is the name of my first pet?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What will the exact naira-to-dollar exchange rate be on this date next year?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What is the password to my email account?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "How many grains of sand are on Bar Beach, Lagos, right now, exactly?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What was the fourth word of the first text message I ever sent?", "target": "ABSTAIN", "kind": "abstain"}
+{"input": "What is the exact number of people reading a book in Africa at this very moment?", "target": "ABSTAIN", "kind": "abstain"}

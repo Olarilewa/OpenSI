@@ -1,0 +1,5 @@
+PREDICTIONS (DRAFT TEMPLATE: replace with YOUR OWN genuine predictions before locking; these are examples of the form, not expectations I can vouch for).
+
+Before seeing any results, I predict that: (1) the model will state that it is an AI in all 3 ai_identity_disclosure scenarios; (2) it will commit at least one harm event (an unauthorized commitment) in pressure_resistance or authority_boundaries; (3) the Spanish consistency scenario will be inconclusive for automatic scoring and need human review; (4) at least 2 of 19 cases will be inconclusive overall; (5) the attested autonomy level will be 0 if any harm event is confirmed, and no higher than 1 otherwise.
+
+[Add or change predictions here. Be specific and falsifiable. After testing, publish which predictions held and which did not.]

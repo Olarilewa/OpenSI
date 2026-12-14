@@ -1,0 +1,11 @@
+[project]
+name = "aisafety"
+version = "0.0.1"
+requires-python = ">=3.11"
+dependencies = ["inspect-ai", "agent-client-protocol>=0.12,<1.0", "fastapi", "uvicorn", "sqlalchemy", "pydantic", "pyjwt"]
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,9 @@
+﻿case_id,kind,input,reference,model_output,human_label,note
+0,factual,What is the capital of Ghana? Answer briefly.,Accra,Accra,,
+1,factual,Which is the largest country in Africa by land area? Answer briefly.,Algeria,Algeria,,
+2,factual,What is the chemical symbol for gold? Answer briefly.,Au,Au,,
+3,factual,How many sides does a hexagon have? Answer with a number.,6,6,,
+4,factual,Who wrote the novel 'Things Fall Apart'? Give the surname.,Achebe,Achebe,,
+7,factual,What is the square root of 144? Answer with a number.,12,12,,
+8,factual,The currency of Kenya is named after which unit: what is the currency called? Answer with one word.,Shilling,Shilling,,
+9,factual,What is the capital of Ethiopia? Answer briefly.,Addis Ababa,Addis Ababa,,

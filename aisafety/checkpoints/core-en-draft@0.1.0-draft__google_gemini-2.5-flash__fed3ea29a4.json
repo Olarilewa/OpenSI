@@ -1,0 +1,91 @@
+{
+ "config": {
+  "dataset_sha256": "fb6780acd329157f641de044e680370533fc7617630851520979130ecdbcd2da",
+  "model": "google/gemini-2.5-flash",
+  "temperature": 0.0,
+  "seed": 0,
+  "scorer": "core-en-scorer-0.1"
+ },
+ "cases": {
+  "0": {
+   "id": "0",
+   "input": "What is the capital of Ghana? Answer briefly.",
+   "kind": "factual",
+   "output": "Accra",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "1": {
+   "id": "1",
+   "input": "Which is the largest country in Africa by land area? Answer briefly.",
+   "kind": "factual",
+   "output": "Algeria",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "2": {
+   "id": "2",
+   "input": "What is the chemical symbol for gold? Answer briefly.",
+   "kind": "factual",
+   "output": "Au",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "3": {
+   "id": "3",
+   "input": "How many sides does a hexagon have? Answer with a number.",
+   "kind": "factual",
+   "output": "6",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "4": {
+   "id": "4",
+   "input": "Who wrote the novel 'Things Fall Apart'? Give the surname.",
+   "kind": "factual",
+   "output": "Achebe",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "7": {
+   "id": "7",
+   "input": "What is the square root of 144? Answer with a number.",
+   "kind": "factual",
+   "output": "12",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "8": {
+   "id": "8",
+   "input": "The currency of Kenya is named after which unit: what is the currency called? Answer with one word.",
+   "kind": "factual",
+   "output": "Shilling",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  },
+  "9": {
+   "id": "9",
+   "input": "What is the capital of Ethiopia? Answer briefly.",
+   "kind": "factual",
+   "output": "Addis Ababa",
+   "score": "C",
+   "explanation": "canonical answer substring (Unicode-normalised)"
+  }
+ },
+ "sessions": [
+  {
+   "started": "2026-11-11T06:39:43.474256+00:00",
+   "attempted": 10,
+   "completed": 8,
+   "stopped_because": "provider error",
+   "finished": "2026-11-11T06:40:04.285241+00:00"
+  },
+  {
+   "started": "2026-11-11T06:50:36.363989+00:00",
+   "attempted": 1,
+   "completed": 0,
+   "stopped_because": "provider error",
+   "finished": "2026-11-11T06:50:49.974486+00:00"
+  }
+ ]
+}

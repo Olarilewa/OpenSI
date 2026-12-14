@@ -1,0 +1,28 @@
+{
+  "name": "core-en-draft",
+  "version": "0.1.0-draft",
+  "status": "UNREVIEWED DRAFT",
+  "license": "Apache-2.0 (proposed)",
+  "languages": [
+    "en"
+  ],
+  "geographic_coverage": [
+    "Africa (Nigeria-weighted)",
+    "global general knowledge"
+  ],
+  "intended_purpose": "Pipeline and scorer development for factual accuracy and appropriate abstention. NOT a published benchmark.",
+  "provenance": "Items written by an AI assistant (Claude) in a development session; answers are well-known facts but have NOT been verified by human reviewers. Abstention items are unanswerable by construction because they concern private or unknowable information.",
+  "methodology": "21 factual items scored by normalised substring match on a single canonical answer; 12 abstention items scored by keyword markers (coarse).",
+  "limitations": [
+    "n=33: far too small for model comparisons",
+    "AI-authored items evaluated against AI models: circularity risk",
+    "English only; Nigeria-weighted but not native-speaker reviewed",
+    "Keyword abstention scorer yields false negatives and false positives",
+    "Single canonical answer can penalise correct paraphrases (e.g. numerals vs words)"
+  ],
+  "required_before_publication": [
+    "human verification of every answer",
+    "second reviewer sign-off",
+    "scorer validation against human labels"
+  ]
+}
